@@ -6,7 +6,7 @@
 
 * [Introdução](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Introdu%C3%A7%C3%A3o)
 * [Metodologia](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Introdu%C3%A7%C3%A3o)
-* [Referencias](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Introdu%C3%A7%C3%A3o)
+* [Referências](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Introdu%C3%A7%C3%A3o)
 
 
 
