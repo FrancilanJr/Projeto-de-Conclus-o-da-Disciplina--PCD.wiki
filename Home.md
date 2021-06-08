@@ -6,7 +6,7 @@
 
 Facimp Wyden - Av. Prudente de Morais, s/n - Parque Sanharol, Imperatriz - MA, 65900-000
 
-Sistemas de informação - Tópicos de informática
+Sistemas de Informação - Tópicos de informática
 
 * [Introdução](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Introdu%C3%A7%C3%A3o)
 * [Metodologia](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Metodologia)
