@@ -1,1 +1,0 @@
-Por Francilan Rodrigues de Sousa Junior
