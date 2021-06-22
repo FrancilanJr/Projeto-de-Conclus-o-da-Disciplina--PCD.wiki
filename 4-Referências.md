@@ -1,4 +1,6 @@
-[https://www.devmedia.com.br/modelos-de-governanca-de-ti/31324](https://www.devmedia.com.br/modelos-de-governanca-de-ti/31324)
+[Devmedia](https://www.devmedia.com.br/modelos-de-governanca-de-ti/31324)
 
-[https://blog.diferencialti.com.br/modelos-de-governanca-de-ti/](https://blog.diferencialti.com.br/modelos-de-governanca-de-ti/)
+[Blog Diferencialti](https://blog.diferencialti.com.br/modelos-de-governanca-de-ti/)
+
+[Wikipedia](https://pt.wikipedia.org/wiki/ISO/IEC_38500)
 
