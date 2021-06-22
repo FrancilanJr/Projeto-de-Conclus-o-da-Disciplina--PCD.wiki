@@ -1,6 +1,6 @@
 ## Projeto de Conclusão da Disciplina - PCD
 
-## Tema: Aplicabilidade das Boas Práticas em Governança de TI
+## Tema: Governança de TI ISO/IEC 38500
 
 **Francilan Rodrigues de Sousa Junior**
 
