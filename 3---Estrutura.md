@@ -1,13 +1,14 @@
-A norma afirma que existem seis princípios que caracterizam uma boa governança de TI, são eles:
+De acordo com a norma existem seis princípios que caracterizam a boa governança de TI:
 
-* **Responsabilidade**: este princípio diz que os indivíduos e os grupos dentro da organização compreendem e aceitam as suas responsabilidades.
-* **Estratégia**: este princípio diz que a estratégia de negócio da organização deve levar em consideração as capacidades atuais e futuras da TI.
-* **Aquisição**: este princípio diz que as aquisições da TI são realizadas por razões válidas, com base em análise apropriada e de forma contínua, com decisões claras e transparentes equilibrando os benefícios, oportunidades, custos e riscos, de curto e longo prazo.
-* **Desempenho**: este princípio diz que a TI deve apoiar a organização oferecendo serviços, níveis de serviço e qualidade de serviço que sejam necessários para atender aos requisitos atuais e futuros de negócio.
-* **Conformidade**: este princípio diz que a TI cumpre a legislação e os regulamentos obrigatórios. Todas as políticas e as práticas são claramente definidas, implantadas e fiscalizadas.
-* **Comportamento Humano**: este princípio diz que todas as políticas, práticas e decisões da TI demonstram respeito pelo comportamento humano, incluindo as necessidades atuais e futuras das pessoas envolvidas no processo.
+* **Responsabilidade**: os indivíduos e os grupos dentro da organização compreendem e aceitam as suas responsabilidades.
+* **Estratégia**: a estratégia de negócio da organização deve levar em consideração as capacidades atuais e futuras da TI.
+* **Aquisição**: as aquisições da TI são realizadas por razões válidas, com base em análise apropriada e de forma contínua, com decisões claras e transparentes equilibrando os benefícios, oportunidades, custos e riscos, de curto e longo prazo.
+* **Desempenho**: a TI deve apoiar a organização oferecendo serviços, níveis de serviço e qualidade de serviço que sejam necessários para atender aos requisitos atuais e futuros de negócio.
+* **Conformidade**: a TI cumpre a legislação e os regulamentos obrigatórios. Todas as políticas e as práticas são claramente definidas, implantadas e fiscalizadas.
+* **Comportamento Humano**: todas as políticas, práticas e decisões da TI demonstram respeito pelo comportamento humano, incluindo as necessidades atuais e futuras das pessoas envolvidas no processo.
 
-Além de definir os princípios a norma também preconiza que os dirigentes governem a TI através de três tarefas principais:
+
+A norma fala que os dirigentes governem a TI através de três tarefas principais:
 
 * Avaliar o uso atual e futuro da TI incluindo estratégias, propostas e os fornecedores.
 
@@ -28,5 +29,7 @@ Segundo a norma devemos aplicar o ciclo Avaliar-Dirigir-Monitorar em cada um dos
 * **Conformidade**: Aplicando a tarefa Avaliar tem-se que no principio da Conformidade devemos avaliar até onde a TI cumpre com as obrigações de conformidade interna e externa. Aplicando a tarefa de Dirigir temos que neste princípio devemos garantir que a TI esteja de acordo com as exigências legais, que as políticas estejam estabelecidas e sendo cumpridas e que as ações de TI sejam sempre éticas. E por fim, na tarefa de Monitorar temos que neste princípio devemos monitorar o cumprimento e conformidade da TI por meio de auditorias, monitorar as atividades de TI para garantir o cumprimento das exigências de privacidade, gerenciamento, conhecimentos estratégico, preservação da memória organizacional e ambiental.
 
 * **Comportamento Humano**: Aplicando a tarefa Avaliar tem-se que no principio do Comportamento Humano devemos avaliar as atividades de TI para garantir que os comportamentos humanos sejam identificados e considerados. Aplicando a tarefa de Dirigir temos que neste princípio devemos exigir que as atividades de TI sejam compatíveis com as diferenças de comportamento humano, que os riscos, oportunidades, constatações e preocupações sejam identificados e relatados por qualquer pessoa a qualquer momento. E por fim, na tarefa de Monitorar temos que neste princípio devemos monitorar as atividades de TI para garantir que os comportamentos humanos identificados permaneçam relevantes e que lhe sejam dadas a devida atenção.
+
+![Avaliar-Dirigir-Monitorar](https://www.target.com.br/Boletim/Imagem/E-boletim/Materia/Boletim_526/M3439/Governan%C3%A7a.gif)
 
 Usando esta norma temos como benefício uma melhor avaliação dos riscos da TI para o negócio e um melhor aproveitamento das oportunidades com o uso da TI na organização. Além disso, temos como benefício a garantia do cumprimento das obrigações regulamentares, legislativas, legais, contratuais, e por fim, que o uso da TI contribua de forma positiva para o bom desempenho da organização através da correta implementação e operação dos ativos de TI, maior clareza quantos as responsabilidades, continuidade e sustentabilidade do negócio, alinhamento entre TI e o negócio e inovação dos serviços necessários ao negócio, redução de custos.
