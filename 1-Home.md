@@ -18,9 +18,9 @@ _francilansousa@gmail.com_
 
 
 
-* [1 - Introdução](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Introdu%C3%A7%C3%A3o)
-* [2 - Estrutura](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/3---Estrutura)
-* [3 - Referências](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Refer%C3%AAncias)
+* [Introdução](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Introdu%C3%A7%C3%A3o)
+* [Estrutura](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/3---Estrutura)
+* [Referências](https://github.com/FrancilanJr/Projeto-de-Conclus-o-da-Disciplina--PCD/wiki/Refer%C3%AAncias)
 
 
 
