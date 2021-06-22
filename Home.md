@@ -11,10 +11,10 @@ Sistemas de Informação - Tópicos de informática
 _francilansousa@gmail.com_
 
 
-**Abstract**. This _Wiki _tutorial is a framework of the ISO / IEC 38500 standard with the aim of demonstrating the basic methods for effective IT governance. We'll cover the 6 principles that characterize good IT governance along with the Assess-Drive-Monitor cycle in each of the principles.
+> **Abstract**. This _Wiki_ tutorial is a framework of the ISO / IEC 38500 standard with the aim of demonstrating the basic methods for effective IT governance. We'll cover the 6 principles that characterize good IT governance along with the Assess-Drive-Monitor cycle in each of the principles.
 
 
-**Resumo**. Este _Wiki _descreve a estrutura da norma ISO/IEC 38500 com o objetivo de demonstrar os princípios necessários para se ter uma governança de TI eficaz. Abordaremos os 6 princípios que caracterizam a boa governança de TI juntamente com o ciclo Avaliar-Dirigir-Monitorar em cada um dos princípios. 
+> **Resumo**. Este _Wiki_ descreve a estrutura da norma ISO/IEC 38500 com o objetivo de demonstrar os princípios necessários para se ter uma governança de TI eficaz. Abordaremos os 6 princípios que caracterizam a boa governança de TI juntamente com o ciclo Avaliar-Dirigir-Monitorar em cada um dos princípios. 
 
 
 
