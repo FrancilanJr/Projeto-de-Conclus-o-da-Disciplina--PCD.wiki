@@ -1,6 +1,6 @@
 ## Projeto de Conclusão da Disciplina - PCD
 
-## Tema: Governança de TI ISO/IEC 38500
+## Tema: Governança de TI  com ISO/IEC 38500
 
 **Francilan Rodrigues de Sousa Junior**
 
