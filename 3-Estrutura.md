@@ -32,4 +32,4 @@ Segundo a norma devemos aplicar o ciclo Avaliar-Dirigir-Monitorar em cada um dos
 
 ![Avaliar-Dirigir-Monitorar](https://www.target.com.br/Boletim/Imagem/E-boletim/Materia/Boletim_526/M3439/Governan%C3%A7a.gif)
 
-Com o uso da norma temos uma melhor avaliação dos riscos da TI para o negócio e um melhor aproveitamento das oportunidades com o uso da TI na organização. E garantido o cumprimento das obrigações regulamentares, legislativas, legais, contratuais, e por fim o uso da TI para o bom desempenho da organização através da correta implementação e operação dos ativos de TI, maior clareza quantos as responsabilidades, continuidade e sustentabilidade do negócio, alinhamento entre TI e o negócio e inovação dos serviços necessários ao negócio, redução de custos.
+Aplicar essa norma na governança de TI é essencial para que a organização esteja padronizada com todo o mundo.
